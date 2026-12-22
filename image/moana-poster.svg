@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#153b54"/>
+      <stop offset=".62" stop-color="#d47a55"/>
+      <stop offset="1" stop-color="#f0bd78"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#238e98"/>
+      <stop offset="1" stop-color="#123e63"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#sky)"/>
+  <circle cx="430" cy="265" r="115" fill="#ffe0a3" opacity=".8"/>
+  <path d="M0 465 Q95 425 190 465 T380 465 T600 450 V900 H0Z" fill="url(#sea)"/>
+  <path d="M0 560 Q90 520 180 560 T360 560 T600 545" fill="none" stroke="#a8e1d4" stroke-width="12" opacity=".75"/>
+  <path d="M0 650 Q100 610 200 650 T400 650 T600 635" fill="none" stroke="#d6f1dc" stroke-width="8" opacity=".55"/>
+  <path d="M88 455 Q135 330 195 455Z" fill="#264d4d"/>
+  <path d="M122 430 Q151 320 180 430Z" fill="#37665a"/>
+  <text x="300" y="755" text-anchor="middle" fill="#fff5df" font-family="Georgia,serif" font-size="68" letter-spacing="10">MOANA</text>
+  <text x="300" y="804" text-anchor="middle" fill="#ffe0a3" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">OKYANUSUN ÇAĞRISI</text>
+</svg>
